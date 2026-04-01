@@ -1,6 +1,6 @@
 {
   "name": "biome-no-router-push-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Biome GritQL plugin that flags router.push() and suggests using router.navigate() instead",
   "files": [
     "no_router_push.grit",
