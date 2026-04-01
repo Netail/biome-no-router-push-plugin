@@ -29,16 +29,16 @@ language js
 ## Installation
 
 ```bash
-npm install -D biome-no-router-push
+npm install -D biome-no-router-push-plugin
 # or
-bun add -d biome-no-router-push
+bun add -d biome-no-router-push-plugin
 ```
 
 Then add the plugin to your `biome.json`:
 
 ```json
 {
-    "plugins": ["./node_modules/biome-no-router-push/no_router_push.grit"]
+    "plugins": ["./node_modules/biome-no-router-push-plugin/no_router_push.grit"]
 }
 ```
 
